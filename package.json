@@ -26,13 +26,13 @@
     "x2js": "^3.4.2",
     "xmldom": "^0.6.0",
     "xpath": "^0.0.32",
-    "yeoman-generator": "^5.5.2",
+    "yeoman-generator": "^10.6.0",
     "yosay": "^2.0.2"
   },
   "devDependencies": {
     "@types/jest": "^27.4.0",
     "jest": "^27.4.5",
     "yeoman-assert": "^3.1.1",
-    "yeoman-test": "^6.2.0"
+    "yeoman-test": "^11.8.4"
   }
 }
